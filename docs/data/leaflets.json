@@ -4062,5 +4062,45 @@
     "end": "2026-12-15"
    }
   ]
+ },
+ {
+  "id": "ozeki-00026807",
+  "store": "ozeki",
+  "title": "12/5(土)～12/6(日) 映え断",
+  "source_url": "https://ozeki.meclib.jp/library/books/261205_26807_a1b1/book/index.html",
+  "start": "2026-12-05",
+  "end": "2026-12-06",
+  "fetched": "2026-12-03",
+  "campaigns": [
+   {
+    "name": "京都府産野菜フェア",
+    "detail": "京都産野菜 各199円ほか",
+    "start": "2026-12-05",
+    "end": "2026-12-06"
+   }
+  ]
+ },
+ {
+  "id": "yaoko-1250",
+  "store": "yaoko",
+  "title": "12月3日（木）〜12月14日（月）号",
+  "source_url": "https://yap-pd.yaoko-net.com/app/flyer/1208/1250",
+  "start": "2026-12-02",
+  "end": "2026-12-14",
+  "fetched": "2026-12-03",
+  "campaigns": [
+   {
+    "name": "くらし応援ポイント（酒類 +5P〜+300P）",
+    "detail": "対象酒類の購入ごとにポイント付与",
+    "start": "2026-12-03",
+    "end": "2026-12-31"
+   },
+   {
+    "name": "直輸入ワイン30%OFF・ワイン20%OFF 対象外あり",
+    "detail": "セクレト組合せ価格は対象外",
+    "start": "2026-12-03",
+    "end": "2026-12-31"
+   }
+  ]
  }
 ]
