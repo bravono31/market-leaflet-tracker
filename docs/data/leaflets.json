@@ -4307,5 +4307,25 @@
   "end": "2026-12-11",
   "fetched": "2026-12-05",
   "campaigns": []
+ },
+ {
+  "id": "ozeki-00026787",
+  "store": "ozeki",
+  "title": "12月イチオシ！お正月②特集！（12/07～12/31）",
+  "source_url": "https://ozeki.meclib.jp/library/books/261207_26787_a1b0/book/index.html",
+  "start": "2026-12-07",
+  "end": "2026-12-31",
+  "fetched": "2026-12-07",
+  "campaigns": []
+ },
+ {
+  "id": "ozeki-00026782",
+  "store": "ozeki",
+  "title": "12月イチオシ！お正月①特集！（12/07～12/31）",
+  "source_url": "https://ozeki.meclib.jp/library/books/261207_26782_a1b0/book/index.html",
+  "start": "2026-12-07",
+  "end": "2026-12-31",
+  "fetched": "2026-12-07",
+  "campaigns": []
  }
 ]
