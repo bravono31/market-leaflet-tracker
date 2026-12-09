@@ -4646,5 +4646,15 @@
     "end": "2026-12-15"
    }
   ]
+ },
+ {
+  "id": "ozeki-00026856",
+  "store": "ozeki",
+  "title": "12/12(土)～12/13(日) 日本の美食巡り",
+  "source_url": "https://ozeki.meclib.jp/library/books/261212_26856_a1b1/book/index.html",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "fetched": "2026-12-10",
+  "campaigns": []
  }
 ]
