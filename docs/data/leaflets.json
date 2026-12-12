@@ -5046,5 +5046,15 @@
     "end": "2026-12-15"
    }
   ]
+ },
+ {
+  "id": "yaoko-1309",
+  "store": "yaoko",
+  "title": "年末年始営業時間変更のお知らせ",
+  "source_url": "https://yap-pd.yaoko-net.com/app/flyer/1208/1309",
+  "start": "2026-12-12",
+  "end": "2027-01-02",
+  "fetched": "2026-12-13",
+  "campaigns": []
  }
 ]
