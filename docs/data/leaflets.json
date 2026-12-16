@@ -5381,5 +5381,25 @@
     "end": "2026-12-22"
    }
   ]
+ },
+ {
+  "id": "ozeki-00026899",
+  "store": "ozeki",
+  "title": "12/19(土)～12/20(日)至極の逸品",
+  "source_url": "https://ozeki.meclib.jp/library/books/261219_26899_a1b1/book/index.html",
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "fetched": "2026-12-17",
+  "campaigns": []
+ },
+ {
+  "id": "yaoko-1319",
+  "store": "yaoko",
+  "title": "12月17日（木）〜12月31日（木）号",
+  "source_url": "https://yap-pd.yaoko-net.com/app/flyer/1208/1319",
+  "start": "2026-12-16",
+  "end": "2026-12-31",
+  "fetched": "2026-12-17",
+  "campaigns": []
  }
 ]
