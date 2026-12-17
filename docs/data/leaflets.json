@@ -5401,5 +5401,32 @@
   "end": "2026-12-31",
   "fetched": "2026-12-17",
   "campaigns": []
+ },
+ {
+  "id": "ozeki-00026903",
+  "store": "ozeki",
+  "title": "オオゼキ緊急号外開催中！（12/21～12/22）",
+  "source_url": "https://ozeki.meclib.jp/library/books/261221_26903_a2b2/book/index.html",
+  "start": "2026-12-21",
+  "end": "2026-12-22",
+  "fetched": "2026-12-18",
+  "campaigns": []
+ },
+ {
+  "id": "ozeki-00026902",
+  "store": "ozeki",
+  "title": "6日間日替わりチラシ開催中！（12/19～12/24）",
+  "source_url": "https://ozeki.meclib.jp/library/books/261219_26902_a5b5/book/index.html",
+  "start": "2026-12-19",
+  "end": "2026-12-24",
+  "fetched": "2026-12-18",
+  "campaigns": [
+   {
+    "name": "キャッシュバックポイント 現金5倍・クレジット/コード決済2倍",
+    "detail": "現金は本体価格100円で5ポイント、クレジット・コード決済は2ポイント(店舗限定・期間限定)",
+    "start": "2026-12-19",
+    "end": "2026-12-20"
+   }
+  ]
  }
 ]
